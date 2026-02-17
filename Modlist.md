@@ -1,0 +1,92 @@
+- Alex's Caves
+- Alex's Mobs
+- AppleSkin
+- Applied Energistics 2
+- Architectury
+- Ars Creo
+- Ars Nouveau
+- Artifacts
+- BaguetteLib
+- Balm
+- Citadel
+- Cloth Config v10 API
+- Compressed Fuel
+- Controlling
+- Corpse
+- CraftingTweaks
+- Create
+- Create Applied Kinetics
+- Create Crafts & Additions
+- Create Diesel Generators
+- Create Enchantment Industry
+- Create Ender Transmission
+- Create Jetpack
+- Create Man of Many Planes
+- Create Slice & Dice
+- Create Stock Bridge
+- Create Utilities
+- Create cobblestone
+- Create: Bells & Whistles
+- Create: Broken Bad ReBroken
+- Create: Connected
+- Create: Copper and Zinc
+- Create: Power Grid
+- Create: Steam 'n' Rails
+- Create: Transmission
+- Create: Trimmed
+- Create: Ultimate Factory
+- Create: Wrencheable Planes
+- CreativeCore
+- Curios API
+- Distant Horizons
+- Dynamic FPS
+- Embeddium
+- EntityCulling
+- Farmer's Delight
+- Fast IP Ping
+- Ferrite Core
+- GuideME
+- Immersive Aircraft
+- Immersive Aircraft: Better Engines
+- Immersive Paintings
+- Jade
+- Jade Addons
+- Jade Modded Entities
+- Just Enough Breeding
+- Just Enough Effects Descriptions
+- Just Enough Items
+- Just Enough Professions \(JEP\)
+- Just Enough Resources
+- Kotlin for Forge
+- L\_Ender 's Delight
+- LionfishAPI
+- Man of Many Planes
+- Mouse Tweaks
+- Oculus
+- PlayerRevive
+- Ramadan Delight
+- Searchables
+- Sophisticated Backpacks
+- Sophisticated Core
+- Sophisticated Storage
+- Sound Physics Remastered
+- Spice of Life: Apple Pie Edition
+- Xaero's Minimap
+- Xaero's World Map
+- YUNG's API
+- YUNG's Better Desert Temples
+- YUNG's Better Dungeons
+- YUNG's Better End Island
+- YUNG's Better Jungle Temples
+- YUNG's Better Mineshafts
+- YUNG's Better Nether Fortresses
+- YUNG's Better Ocean Monuments
+- YUNG's Better Strongholds
+- YUNG's Better Witch Huts
+- \[Let's Do\] Bakery
+- \[Let's Do\] Farm & Charm
+- \[Let's Do\] HerbalBrews
+- \[Let's Do\] NetherVinery
+- \[Let's Do\] Vinery
+- cataclysm
+- corpsecurioscompat
